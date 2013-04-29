@@ -41,7 +41,7 @@ Major design decision, such as external dependencies, should be documented. Thes
 
 You will each (indivually) submit a postmortem report that discusses what you learned as part of the development process. This report should include a description of how your team worked, what was good/bad, and what you would change the next time you work on a similar project.
 
-[More information]() about the postmortem report (format, pages, etc.) is available in the [course wiki]()
+[More information](https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report) about the Post-mortem report (format, pages, etc.) is available in the [course wiki]()
 
 ### Final Grade
 
