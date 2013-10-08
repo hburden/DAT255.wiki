@@ -2,7 +2,7 @@ You should conduct a post mortem analysis of the project of your group assignmen
 
 1. Which processes and practices did you use in your project?
 2. Approximately, how much time was spent (in total and by each group member) on the steps/activities involved as well as for the project as a whole? 
-3. For each of the techniques and practices used in your project you should answer all the questions: 
+3. For each of the techniques and practices used (such as standup meetings, pair programming, TDD, etc.) in your project you should answer all the questions: 
 	1. What was the advantage of this technique based on your experience in this assignment? 
 	2. What was the disadvantage of this technique based on your experience in this assignment? 
 	3. How efficient was the technique given the time it took to use? 
