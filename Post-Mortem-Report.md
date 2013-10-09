@@ -11,7 +11,8 @@ You should conduct a post mortem analysis of the project of your group assignmen
 	6. If you had the practice/technique in a part of the project and not the entire project, how was using it compared to not using it? 
 4. What worked well in how you worked in this project? 
 5. What did not work well in how you worked in this project? 
-6. How did you work together as a group in the project? What worked and not in your interaction(s)? 
-7. What would you do differently in a future but similar project? 
+6. Reflections over non process specific decisions?
+7. How did you work together as a group in the project? What worked and not in your interaction(s)? 
+8. What would you do differently in a future but similar project? 
 
 Please upload your report to the group repository or send it to morgan@cse.gu.se no later than Oct 27 24:00. Use the group name or group number as filename (e.g., group1.pdf). The report should not exceed 10 pages and should be in either PDF or HTML ([Markdown](http://github.github.com/github-flavored-markdown/)). Your report should be in either English or Swedish.
