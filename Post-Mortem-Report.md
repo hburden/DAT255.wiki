@@ -15,4 +15,4 @@ You should conduct a post mortem analysis of the project of your group assignmen
 7. How did you work together as a group in the project? What worked and not in your interaction(s)? 
 8. What would you do differently in a future but similar project? 
 
-Please upload your report to the group repository or send it to morgan@cse.gu.se no later than June 5 24:00. Use the group name or group number as filename (e.g., group1.pdf). The report should not exceed 10 pages and should be in either PDF or HTML ([Markdown](http://github.github.com/github-flavored-markdown/)). Your report should be in either English or Swedish.
+Please upload your report to the group repository or send it to burden@cse.gu.se no later than Oct 31 at 24:00. Use the group name or group number as filename (e.g., group1.pdf). The report should not exceed 10 pages and should be in either PDF or HTML ([Markdown](http://github.github.com/github-flavored-markdown/)). Your report should be in either English or Swedish.
