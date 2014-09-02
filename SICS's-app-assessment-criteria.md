@@ -1,5 +1,3 @@
-# SICS assessment criteria for the apps
-
 ## Safety
 Does the App meet the HMI design & HMI performance criteria? Questions that will help the driver to assess the App from a safety perspective:
 * How many tasks can be performed while driving (and meeting the performance criteria)
