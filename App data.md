@@ -1,4 +1,4 @@
-# Please send an e-mail to Amir and Håkan detailing:
+# Please send an e-mail to Amir (amir.mohagheghzadeh@ait.gu.se) and Håkan detailing:
 * Team name & number, Team leader name (App project leader)
 * App name
 * App description
