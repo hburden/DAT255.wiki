@@ -1,4 +1,4 @@
-# Please send an e-mail to Amir (amir.mohagheghzadeh@ait.gu.se) and Håkan detailing:
+# Please send an e-mail to Amir and Håkan detailing:
 * Team name & number, Team leader name (App project leader)
 * App name
 * App description
@@ -21,6 +21,9 @@
 * Vehicle Productivity-related Apps - Driver coaching, Uptime Services, truck check ...
 * Safety & Security-related Apps - Safe parking, Remote vehicle control, Truck location & geo-fencing ...
 * Other - Any App services that don’t fill into the categories above
+
+# Amir's e-mail:
+amir.mohagheghzadeh@ait.gu.se
 
 
 
