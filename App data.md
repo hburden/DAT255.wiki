@@ -1,4 +1,4 @@
-# Please bring to presentation a paper detailing:
+# Please send an e-mail to Amir and Håkan detailing:
 * Team name & number, Team leader name (App project leader)
 * App name
 * App description
