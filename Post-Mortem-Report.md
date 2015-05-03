@@ -17,6 +17,4 @@ You should conduct a post mortem analysis of the project of your group assignmen
 
 Please note that technical issues, such as the use of specific external dependencies, should be discussed in the developer documentation. If certain technical issues had an impact on any of the things listed above, e.g., your choice of *something technical* made *a practice or technique* difficult, it can be included in the post-mortem report. However, please focus on your experience rather than technical details.
 
-Fill out the survey at https://docs.google.com/forms/d/1d415vXPCRJ_5FiRJRFSmpNZlU58WMsfdg875KQwHKbw/viewform?usp=send_form . One survey answer per team, please. 
-
 Please upload your report to the group repository or send it to burden@cse.gu.se no later than Oct 31 at 24:00. Use the group name or group number as filename (e.g., group1.pdf). The report should not exceed 10 pages and should be in either PDF or HTML ([Markdown](http://github.github.com/github-flavored-markdown/)). Your report should be in either English or Swedish.
