@@ -1,1 +1,1 @@
-Welcome to the DAT255 wiki!
+Welcome to the DAT255 wiki! Please ignore any pages marked as (OLD).
