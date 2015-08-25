@@ -14,6 +14,7 @@ You should conduct a post mortem analysis of the project of your group assignmen
 6. Reflections over non process specific decisions?
 7. How did you work together as a group in the project? What worked and not in your interaction(s)? 
 8. What would you do differently in a future but similar project? 
+9. How did you handle the workshops? How did you select the team representative, how did you share feedback within the team, what would you do differently next time, would you have preferred another way of interacting with customers?
 
 Please note that technical issues, such as the use of specific external dependencies, should be discussed in the developer documentation. If certain technical issues had an impact on any of the things listed above, e.g., your choice of *something technical* made *a practice or technique* difficult, it can be included in the post-mortem report. However, please focus on your experience rather than technical details.
 
