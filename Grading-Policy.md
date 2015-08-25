@@ -25,22 +25,15 @@ We will also consider how well the finished application captures the vision, how
 
 This step could be considered as a final acceptance test by a customer.
 
-### 2. Design Decisions (10% of final grade)
+### 2. Implementation and testing (40% of final grade)
 
 Various design elements, such as user interface, classes and packages, as well as external dependencies (libraries and services) will be considered. Each of these should be well motivated by user stories and application needs. If you choose to use any external dependencies (other than the Android SDK, such as graphics engines or web services), these should be motivated.
 
-### 3. Development and Code Quality (15% of final grade)
-
 The produced source code should be of high quality. This includes, for example, that you take object-oriented design patterns (GRASP) into account, that you comment your code, that you refactor your code, etc. We will, for example, check the size of classes and the amount of comments. We expect you to continuously integrate your code, so your github repository should be updated and used in a good way.
-
-### 4. Documentation and Testing (15% of final grade)
 
 Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artefacts. We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
 
-### 5. Development Process (30% of final grade)
+### 3. Development Process (30% of final grade)
 
 Post-mortem report: (https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report).
 
-### Final Grade
-
-At the end of each project, each group will recieve a total score (0-100), based on the five themes. Each theme score will be briefly motivated. The total score will determine your final grade.   
