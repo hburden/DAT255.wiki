@@ -1,21 +1,7 @@
 # Grading Policy
 
-The [course goals] state that, after completion of this course the student should possess the following understanding, skills, abilities, and judgement:
-
-1. **Knowledge and understanding**, the student should:
-	1. Understand the principles of software development processes and projects
-	2. Understand the principles of working with requirements and test cases
-	3. Understand the complexity of working in software development teams
-	4. Understand the difference between small scale programming and taking part in software engineering projects
-2. **Skills and abilities**, the student should:
-	1. Be able to plan and execute a small software development project in a team;
-	2. Be able to fill at least two of the following software engineering roles: project manager, architect, analyst, designer, tester.
-	3. Be able to apply skills from programming courses and other relevant courses in a project-like environment. 
-3. **Judgement and approach**, the student should:
-	1. Be familiar with various software development process models, tools and techniques
-	2. Be able to reflect on the choice of software engineering methods in the project.
-
-During the course you will take part in a project to produce an Android application. During this project, you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill each of the critera listed above. We will judge these three according to the following, weighted themes.
+During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill the [learning goals][goals] as stated on the main page. We will judge these three according to the following, weighted themes.
+[goals]: https://github.com/hburden/DAT255/README.md
 
 ### 1. Product, Vision and Requirements (30% of final grade)
 
