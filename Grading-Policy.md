@@ -1,6 +1,6 @@
 # Grading Policy
 
-During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill the [learning goals][goals] as stated on the main page. We will judge these three according to the following, weighted themes.
+During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill the [learning goals][goals] (as stated on the main page). We will judge these three according to the following, weighted themes.
 [goals]: https://github.com/hburden/DAT255/blob/master/README.md
 
 ### 1. Product, Vision and Requirements (30% of final grade)
