@@ -58,4 +58,4 @@ In order to assess the contribution of each team member we will use the personal
 
 Besides the individual evaluation we will use *gitinspector* to see who has contributed with what within the team. Other sources will also be used when applicable, such as stakeholder feedback, teacher observations and/or impressions from supervisors.
 
-We rarely change an individual grade based on one source of information. And remember, the best way to make sure to pass the course is to participate actively in the team collaboration.  
+We rarely change an individual grade based on one source of information. And remember, the best way to make sure to pass the course is to participate actively in the team effort.  
