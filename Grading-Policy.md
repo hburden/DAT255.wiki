@@ -1,4 +1,4 @@
-During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *user experience* of the finished application, the produced artifacts relevant for the *implementation* and your reflections on the the *development process* to evaluate how well you as a team fulfill the [learning goals][goals] (as stated on the main page). The individual grades will then be based on the team assessment with respect to each team members individual  contribution.
+During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *user experience* of the finished application, the produced artifacts relevant for the *implementation* and your reflections on the *development process* to evaluate how well you as a team fulfill the [learning goals][goals] (as stated on the main page). The individual grades will then be based on the team assessment with respect to each team members individual  contribution.
 [goals]: https://github.com/hburden/DAT255/blob/master/README.md
 
 ## Team assessment
@@ -30,7 +30,7 @@ The total sum is then translated into a grade so that
 
 - 0-39 points = U (failed)
 - 40-59 points = 3 or G
-- 60 - 79 = 4
-- 80-100 = 5 or VG
+- 60-79 points = 4
+- 80-100 points = 5 or VG
 
 ## Individual contribution
