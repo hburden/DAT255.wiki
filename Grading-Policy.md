@@ -1,17 +1,18 @@
-# Grading Policy
-
-During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill the [learning goals][goals] (as stated on the main page). We will judge these three according to the following, weighted themes.
+During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *user experience* of the finished application, the produced artifacts relevant for the *implementation* and your reflections on the the *development process* to evaluate how well you as a team fulfill the [learning goals][goals] (as stated on the main page). The individual grades will then be based on the team assessment with respect to each team members individual  contribution.
 [goals]: https://github.com/hburden/DAT255/blob/master/README.md
 
-### 1. User experience (30% of final grade)
+## Team assessment
 
-The finished product will be judged based on how "good" it is as well as in terms of the inital vision and the produced stories. How "good" it is will be based general qualities, such as perfomance, usability, and stability as well as qualities take make sense for the domain. Any non-functional requirements that are expressed as stories will be taken into account when determining "goodness".
+The team will be assessed based on the final presentation and the delivered artifacts. Only artifacts uploaded to the team repository with a time-stamp before the deadline will be considered in the assessment process. You can use the README file to explain the content of the repository.
 
-We will also consider how well the finished application captures the vision, how well the stories capture the vision, and how these are realized in the application.
+### 1. User experience (30 points)
 
-This step could be considered as a final acceptance test by a customer.
+The finished product will be judged based on the initial vision and qualities such as performance, usability and stability as well as customer value that make sense for the domain. We will also consider how well the finished application captures the vision, how well the vision is motivated by interviews/user stories/customer requests etc. The appearance of the GUI will also be assessed.
 
-### 2. Implementation (40% of final grade)
+
+
+
+### 2. Implementation (40 points)
 
 Various design elements, such as user interface, classes and packages, as well as external dependencies (libraries and services) will be considered. Each of these should be well motivated by user stories and application needs. If you choose to use any external dependencies (other than the Android SDK, such as graphics engines or web services), these should be motivated.
 
@@ -19,7 +20,17 @@ The produced source code should be of high quality. This includes, for example, 
 
 Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artefacts. We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
 
-### 3. Development Process (30% of final grade)
+### 3. Development Process (30 points)
 
 Post-mortem report: (https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report).
 
+### Team grade
+
+The total sum is then translated into a grade so that
+
+- 0-39 points = U (failed)
+- 40-59 points = 3 or G
+- 60 - 79 = 4
+- 80-100 = 5 or VG
+
+## Individual contribution
