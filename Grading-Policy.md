@@ -18,11 +18,9 @@ When assessing the report we reward:
 
 ### 2. Implementation (40 points)
 
-Various design elements, such as user interface, classes and packages, as well as external dependencies (libraries and services) will be considered. Each of these should be well motivated by user stories and application needs. If you choose to use any external dependencies (other than the Android SDK, such as graphics engines or web services), these should be motivated.
+The produced source code should be of high quality. This includes, for example, that you take object-oriented design patterns into account, that you comment your code but remove out-commented code, that you refactor when appropriate etc. We will, for example, check the size of classes and the amount of comments. We expect you to continuously integrate your code, so your github repository should be updated and used in a way that supports agile development.
 
-The produced source code should be of high quality. This includes, for example, that you take object-oriented design patterns (GRASP) into account, that you comment your code, that you refactor your code, etc. We will, for example, check the size of classes and the amount of comments. We expect you to continuously integrate your code, so your github repository should be updated and used in a good way.
-
-Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artefacts. We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
+Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artefacts. You do not need to motivate tools and technologies requested by the project description (such as Android or Git). We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
 
 When assessing the artifacts we reward:
 
@@ -55,3 +53,9 @@ The total sum is then translated into a team grade so that
 Individual grades will be based on the team grade but can deviate according to the individual contribution.
 
 ## Individual contribution
+
+In order to assess the contribution of each team member we will use the personal evaluation submitted at the end of the project. Every *team member* should submit a brief evaluation of the members of the team, including themselves. Imagine that you have a budget of $10 per team member, including yourself (so, $50 for a group of 5). How would you distribute this amount among the team members, based on their commitment and contribution? Note that you are not allowed to pay everyone the same amount! Email your evaluation (name and amount for each team member, including yourself) to burden@cse.gu.se no later than Oct 30 17:00. (The evaluation will not affect the group grade, it will only be used to determine individual variation within a group. However, if you do not submit this evaluation, you will not pass the course).
+
+Besides the individual evaluation we will use *gitinspector* to see who has contributed with what within the team. Other sources will also be used when applicable, such as stakeholder feedback, teacher observations and/or impressions from supervisors.
+
+We rarely change an individual grade based on one source of information. And remember, the best way to make sure to pass the course is to participate actively in the team collaboration.  
