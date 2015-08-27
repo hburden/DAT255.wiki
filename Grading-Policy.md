@@ -3,7 +3,7 @@
 During the course you will learn various roles (such as scrum master, developer, etc.), produce a number of artifacts (such as user stories, test cases, etc.), and deliver a finished application. We will use the *finished application*, the *development process* and the *produced artifacts* to evaluate how well you fulfill the [learning goals][goals] (as stated on the main page). We will judge these three according to the following, weighted themes.
 [goals]: https://github.com/hburden/DAT255/blob/master/README.md
 
-### 1. Product, Vision and Requirements (30% of final grade)
+### 1. User experience (30% of final grade)
 
 The finished product will be judged based on how "good" it is as well as in terms of the inital vision and the produced stories. How "good" it is will be based general qualities, such as perfomance, usability, and stability as well as qualities take make sense for the domain. Any non-functional requirements that are expressed as stories will be taken into account when determining "goodness".
 
@@ -11,7 +11,7 @@ We will also consider how well the finished application captures the vision, how
 
 This step could be considered as a final acceptance test by a customer.
 
-### 2. Implementation and testing (40% of final grade)
+### 2. Implementation (40% of final grade)
 
 Various design elements, such as user interface, classes and packages, as well as external dependencies (libraries and services) will be considered. Each of these should be well motivated by user stories and application needs. If you choose to use any external dependencies (other than the Android SDK, such as graphics engines or web services), these should be motivated.
 
