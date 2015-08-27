@@ -22,15 +22,18 @@ Major design decision, such as external dependencies, should be documented. Thes
 
 ### 3. Development Process (30 points)
 
-Post-mortem report: (https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report).
+The development process and team collaboration is evaluated by writing a [Post-mortem report][PMR].
+[PMR]: https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report
 
 ### Team grade
 
-The total sum is then translated into a grade so that
+The total sum is then translated into a team grade so that
 
 - 0-39 points = U (failed)
 - 40-59 points = 3 or G
 - 60-79 points = 4
 - 80-100 points = 5 or VG
+
+Individual grades will be based on the team grade but can deviate according to the individual contribution.
 
 ## Individual contribution
