@@ -11,7 +11,7 @@ The finished product will be judged based on the initial vision and qualities su
 
 When assessing the report we reward:
 
-- Customer value over your own personal wishes
+- Customer value over your own personal opinion
 - A finished product over a shaky attempt
 - User-friendly over usable
 
@@ -20,7 +20,7 @@ When assessing the report we reward:
 
 The produced source code should be of high quality. This includes, for example, that you take object-oriented design patterns into account, that you comment your code but remove out-commented code, that you refactor when appropriate etc. We will, for example, check the size of classes and the amount of comments. We expect you to continuously integrate your code, so your github repository should be updated and used in a way that supports agile development.
 
-Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artefacts. You do not need to motivate tools and technologies requested by the project description (such as Android or Git). We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
+Major design decision, such as external dependencies, should be documented. These can be documented via user stories, source code, or other artifacts. You do not need to motivate tools and technologies requested by the project description (such as Android or Git). We also expect you to produce tests for the user stories, as documentation for both your application and your source code.
 
 When assessing the artifacts we reward:
 
@@ -37,7 +37,7 @@ When assessing the report we reward:
 
 - Your experiences over conclusions found in the literature
 - Reflections that go beyond those requested for the report, such as comparing to relevant literature or across experiences
-- Honesty over a polished version
+- Honesty over a polished version (keep it real!)
 
 [PMR]: https://github.com/morganericsson/DAT255/wiki/Post-Mortem-Report
 
@@ -50,7 +50,7 @@ The total sum is then translated into a team grade so that
 - 60-79 points = 4
 - 80-100 points = 5 or VG
 
-Individual grades will be based on the team grade but can deviate according to the individual contribution.
+Individual grades will then be based on the team grade but can deviate according to the individual contribution.
 
 ## Individual contribution
 
