@@ -16,3 +16,6 @@
 - Carmen
 - Prothean software
 - Kod blå
+
+## Wednesday 13-17 3209-17
+- Qlajd
