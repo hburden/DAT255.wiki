@@ -6,7 +6,7 @@
 ## Monday 8-12 Ju520
 - Thenardite
 - Merk
-- Tesla
+
 
 ## Tuesday 8-12 Ju520
 - Alive and Clickin'
@@ -20,3 +20,4 @@
 
 ## Wednesday 13-17 3209-17
 - Qlajd
+- Tesla
