@@ -2,10 +2,13 @@
 - GhostBusses
 - ~donnerda
 - Grupp Osqar
+- Team Bus-Gen
+- Super Friends
 
 ## Monday 8-12 Ju520
 - Thenardite
 - Merk
+- BGreen
 
 
 ## Tuesday 8-12 Ju520
@@ -21,3 +24,4 @@
 ## Wednesday 13-17 3209-17
 - Qlajd
 - Tesla
+- Signal Unknown
