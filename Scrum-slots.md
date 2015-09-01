@@ -4,6 +4,8 @@
 - Grupp Osqar
 - Team Bus-Gen
 - Super Friends
+- Ingen-Gör
+
 
 ## Monday 8-12 Ju520
 - Thenardite
@@ -27,3 +29,5 @@
 - Tesla
 - Signal Unknown
 - OwlDroid
+- El Bús
+- SocTec
