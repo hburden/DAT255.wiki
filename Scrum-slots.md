@@ -9,6 +9,7 @@
 - Thenardite
 - Merk
 - BGreen
+- DevIT
 
 
 ## Tuesday 8-12 Ju520
@@ -25,3 +26,4 @@
 - Qlajd
 - Tesla
 - Signal Unknown
+- OwlDroid
