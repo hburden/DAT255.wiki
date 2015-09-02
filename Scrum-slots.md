@@ -34,3 +34,4 @@
 - El Bús
 - SocTec
 - Duct Tape Solutions
+- hiHats
