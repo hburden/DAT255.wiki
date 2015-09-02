@@ -13,6 +13,7 @@
 - Merk
 - BGreen
 - DevIT
+- VästQuiz
 
 
 ## Tuesday 8-12 Ju520
