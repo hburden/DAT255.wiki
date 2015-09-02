@@ -14,6 +14,7 @@
 - BGreen
 - DevIT
 - VästQuiz
+- Tillfälligt Gruppnamn
 
 
 ## Tuesday 8-12 Ju520
