@@ -16,6 +16,7 @@
 - VästQuiz
 - Tillfälligt Gruppnamn
 - hiHats
+- MaxMen
 
 
 ## Tuesday 8-12 Ju520
