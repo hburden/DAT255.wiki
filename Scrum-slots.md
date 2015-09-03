@@ -15,6 +15,7 @@
 - DevIT
 - VästQuiz
 - Tillfälligt Gruppnamn
+- hiHats
 
 
 ## Tuesday 8-12 Ju520
@@ -35,4 +36,3 @@
 - El Bús
 - SocTec
 - Duct Tape Solutions
-- hiHats
