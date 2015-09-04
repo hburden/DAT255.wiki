@@ -14,7 +14,6 @@
 - BGreen
 - DevIT
 - VästQuiz
-- Tillfälligt Gruppnamn
 - hiHats
 - MaxMen
 
@@ -37,3 +36,4 @@
 - El Bús
 - SocTec
 - Duct Tape Solutions
+- Tillfälligt Gruppnamn
