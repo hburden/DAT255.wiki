@@ -15,7 +15,7 @@
 - DevIT
 - VästQuiz
 - hiHats
-- MaxMen
+
 
 
 ## Tuesday 8-12 Ju520
@@ -27,6 +27,7 @@
 - Carmen
 - Prothean software
 - Kod blå
+- MaxMen
 
 ## Wednesday 13-17 3209-17
 - Qlajd
