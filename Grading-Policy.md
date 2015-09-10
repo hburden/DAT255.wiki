@@ -9,7 +9,7 @@ The team will be assessed based on the final presentation and the delivered arti
 
 The finished product will be judged based on the initial vision and qualities such as performance, usability and stability as well as customer value that make sense for the domain. We will also consider how well the finished application captures the vision, how well the vision is motivated by interviews/user stories/customer requests etc. The appearance of the GUI will also be assessed.
 
-When assessing the report we reward:
+When assessing the user experience we reward:
 
 - Customer value over your own personal opinion
 - A finished product over a shaky attempt
