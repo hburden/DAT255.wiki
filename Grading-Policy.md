@@ -7,7 +7,7 @@ The team will be assessed based on the final presentation and the delivered arti
 
 ### 1. User experience (30 points)
 
-The finished product will be judged based on the initial vision and qualities such as performance, usability and stability as well as customer value that make sense for the domain. We will also consider how well the finished application captures the vision, how well the vision is motivated by interviews/user stories/customer requests etc. The appearance of the GUI will also be assessed.
+The finished product will be judged based on the initial vision/concept and qualities such as performance, usability and stability as well as customer values that make sense for the domain. We will also consider how well the finished application captures the vision/concept, how well the vision/concept is motivated by interviews/user stories/customer requests etc. The appearance of the GUI will also be assessed.
 
 When assessing the user experience we reward:
 
