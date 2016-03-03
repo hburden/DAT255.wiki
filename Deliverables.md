@@ -17,7 +17,7 @@ The second deliverable is a *working prototype* (APK) for the final presentation
 
 # D3: Deliverable 3
 The third deliverable consists of:
-- D1
+- D1 A & B
 - D2 including the source code and unit, system and/or integration tests
 - The test cases and other documentation describing the prototype 
 -- A few user stories
