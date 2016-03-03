@@ -1,9 +1,12 @@
 # D1: Deliverable 1
-The first deliverable consists of:
+The first deliverable consists of two parts,
+### D1.A:
+- A one-page document drawing on the lessons from the Lego scrum exercise on how to initially work with scrum
+To be handed in at least 24h before the lecture on Scrum
+### D1.B:
 - A vision or a concept for the prototype
 - An initial product backlog
-- A one-page document drawing on the lessons from the Lego scrum exercise on how to initially work with scrum
-Make sure D1 is in your git account in time for the supervision meeting!
+Make sure D1.B is in your git account in time for the first process supervision meeting!
 
 # D2: Deliverable 2
 The second deliverable is a *working prototype* (APK) for the final presentation.
