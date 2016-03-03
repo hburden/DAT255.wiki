@@ -1,8 +1,10 @@
 # D1: Deliverable 1
 The first deliverable consists of two parts,
+
 **D1.A:**
 - A one-page document drawing on the lessons from the Lego scrum exercise on how to initially work with scrum
 To be handed in at least 24h before the lecture on Scrum
+
 **D1.B:**
 - A vision or a concept for the prototype
 - An initial product backlog
