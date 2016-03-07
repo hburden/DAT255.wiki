@@ -25,7 +25,9 @@ The last deliverable consists of:
 - D2 
 - D3 including the source code and unit, system and/or integration tests
 - The output from running the code quality analysis
-- The test cases and other documentation describing the prototype 
+- The test cases and other documentation describing the prototype
+
+-- The FindBugs analysis 
 -- A few user stories
 -- Acceptance tests
 -- Developer documentation (information relevant to people who work on the project) Suggestions:
@@ -37,7 +39,7 @@ The last deliverable consists of:
 -- Protocol (client/server)
 -- External dependencies
 -- Others that fit your project
-- The reflectionm report
+- The reflection report
 
 Note that the amount of documentation will vary depending on project, but *every group* **must** submit some documentation. If you are unsure about what to document, consult a supervisor.
 
