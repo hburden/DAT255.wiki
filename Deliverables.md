@@ -14,6 +14,7 @@ To be e-mailed to the course responsible at least 24h before the lecture on Scru
 Make sure D1.B is in your git account in time for the first process supervision meeting!
 
 # D2: Half-time evaluation
+A one-page document reflecting on the work so far, both in terms of process and product.
 
 # D3: Final presentation
 The third deliverable is a *working prototype* (APK) for the final presentation.
