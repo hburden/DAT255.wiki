@@ -24,21 +24,18 @@ The last deliverable consists of:
 - D1.A & D1.B
 - D2 
 - D3 including the source code and unit, system and/or integration tests
-- The output from running the code quality analysis
 - The test cases and other documentation describing the prototype
-
--- The FindBugs analysis 
--- A few user stories
--- Acceptance tests
--- Developer documentation (information relevant to people who work on the project) Suggestions:
--- How does the build process work
--- What major parts / components are there in the application
--- Design decisions (such as API-level, etc.)
--- Architectural structure of the prototype
--- Behavioural aspects of the prototype
--- Protocol (client/server)
--- External dependencies
--- Others that fit your project
+- The FindBugs analysis 
+- The user stories
+- Acceptance tests
+- Developer documentation (information relevant to people who work on the project) 
+- What major parts / components are there in the application
+- Design decisions (such as API-level, etc.)
+- Architectural structure of the prototype
+- Behavioural aspects of the prototype
+- Protocol (client/server)
+- External dependencies
+- Others that fit your project
 - The reflection report
 
 Note that the amount of documentation will vary depending on project, but *every group* **must** submit some documentation. If you are unsure about what to document, consult a supervisor.
