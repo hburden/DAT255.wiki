@@ -21,7 +21,7 @@ The third deliverable is a *working prototype* (APK) for the final presentation.
 
 # D4: Signing off
 The last deliverable consists of:
-- D1 A & B
+- D1.A & D1.B
 - D2 
 - D3 including the source code and unit, system and/or integration tests
 - The output from running the code quality analysis
